@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block bgcolor %}
+lightpink
+{% endblock bgcolor %}
+
+{% block title %}update teacher{% endblock title %}
+
+{% block content %}
+<form action="" method="post">
+{% csrf_token %}
+{{ form.as_p }} <br>
+<input type="submit" value="update">
+</form>
+{% endblock  %}
